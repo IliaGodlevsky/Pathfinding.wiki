@@ -11,11 +11,11 @@ The IVertex interface includes
 
 * bool IsStart{get;set;} property. If a vertex is considered to be a start of [pathfinding](Pathfinding) this property must be set to true.
 
-* bool IsVisited{get;set;} property. In all vertices, that during the [pathfinding](Pathfinding) was visited, this property will be set to true. Algorithm will not visited such a vertex again.
+* bool IsVisited{get;set;} property. In all vertices, that during the [pathfinding](Pathfinding) was visited, this property will be set to true. Algorithm will not visite such a vertex again.
 
 * int Cost{get;set;} property. It is the cost of vertex. This number also is displayed on graph field.
 
-* List<Vertex> Neighbours {get;set;} property. Contains vertices that surrounds vertex.
+* List<IVertex> Neighbours {get;set;} property. Contains vertices that surrounds vertex.
 
 * double AccumulatedCost {get;set;} property. This is the cost, that consists of all the sum of costs of vertices from start vertex to this vertex.
 
