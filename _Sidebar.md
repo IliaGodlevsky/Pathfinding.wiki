@@ -1,4 +1,6 @@
-**Pathfinding algorithms**
+## **Pathfinding algorithms**
+
+***
 
   * [_Li algorithm_](https://github.com/IliaGodlevsky/PathFinding/blob/master/PathFind/GraphLibrary/PathFindingAlgorithm/LiAlgorithm.cs)
   * [_Dikstra's algorithm_](https://github.com/IliaGodlevsky/PathFinding/blob/master/PathFind/GraphLibrary/PathFindingAlgorithm/DijkstraAlgorithm.cs)
