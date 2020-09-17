@@ -1,6 +1,4 @@
-### Informal description
-
-***
+**Informal description**
 
 1. Place the node from which the pathfinding starts in the  empty queue.
 2. Extract vertex from the head of the queue and mark it as visited.
@@ -10,5 +8,7 @@
 end the pathfinding with the result "failure".
 4. Return to item 2.
 
-### Formal description : 
+***
+
+**Formal description** : 
 [**LeeAlgorithm.cs**](https://github.com/IliaGodlevsky/PathFinding/blob/master/PathFind/GraphLibrary/PathFindingAlgorithm/LeeAlgorithm.cs)
