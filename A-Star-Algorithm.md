@@ -10,6 +10,9 @@ The heuristic function is problem-specific. If the heuristic function is admissi
 > in third item of dijkstra algorithm make next action : ...if the current vertex A is marked with a distance of 6, and the edge connecting it with a neighbour B has length 2, then the distance to B through A will be 6 + 2 + **_result of heuristic function_**...
 
 **Formal description** : 
+
+***
+
 *[AStarAlgorithm.cs](https://github.com/IliaGodlevsky/PathFinding/blob/master/PathFind/GraphLibrary/PathFindingAlgorithm/AStarAlgorithm.cs)
 
 *[AStarModified.cs](https://github.com/IliaGodlevsky/PathFinding/blob/master/PathFind/GraphLibrary/PathFindingAlgorithm/AStartModified.cs)
