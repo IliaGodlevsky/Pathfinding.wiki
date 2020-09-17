@@ -9,4 +9,4 @@ A* terminates when the path it chooses to extend is a path from start to destina
 The heuristic function is problem-specific. If the heuristic function is admissible, meaning that it never overestimates the actual cost to get to the goal, A* is guaranteed to return a least-cost path from start to destination. The algorithm estends [Dijkstra algorithm](https://github.com/IliaGodlevsky/PathFinding/wiki/Dijkstra-algorithm)
 > in third item of dijkstra algorithm make next action : ...if the current vertex A is marked with a distance of 6, and the edge connecting it with a neighbour B has length 2, then the distance to B through A will be 6 + 2 + **_result of heuristic function_**...
 
-**Formal description** : [A* algorithm](https://github.com/IliaGodlevsky/PathFinding/blob/master/PathFind/GraphLibrary/PathFindingAlgorithm/AStarAlgorithm.cs)
+**Formal description** : [AStarAlgorithm.cs](https://github.com/IliaGodlevsky/PathFinding/blob/master/PathFind/GraphLibrary/PathFindingAlgorithm/AStarAlgorithm.cs)
