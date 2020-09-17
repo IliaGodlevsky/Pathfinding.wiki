@@ -11,4 +11,5 @@ The heuristic function is problem-specific. If the heuristic function is admissi
 
 **Formal description** : 
 *[AStarAlgorithm.cs](https://github.com/IliaGodlevsky/PathFinding/blob/master/PathFind/GraphLibrary/PathFindingAlgorithm/AStarAlgorithm.cs)
+
 *[AStarModified.cs](https://github.com/IliaGodlevsky/PathFinding/blob/master/PathFind/GraphLibrary/PathFindingAlgorithm/AStartModified.cs)
