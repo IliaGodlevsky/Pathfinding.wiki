@@ -1,6 +1,6 @@
 ## **Pathfinding algorithms**
 
-  * Li algorithm
+  * [Lee algorithm](Lee algorithm)
   * Dikstra's algorithm
   * A* algorithm
   * Greedy algorithms
