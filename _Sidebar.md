@@ -1,4 +1,4 @@
-### **Pathfinding algorithms**
+### **Pathfinding**
 
   * [Lee algorithm](https://github.com/IliaGodlevsky/PathFinding/wiki/Lee-algorithm)
   * Dikstra's algorithm
