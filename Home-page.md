@@ -1,0 +1,5 @@
+**Pathfinding** or **pathing** is the plotting, by a computer application, of the shortest route between two points. It is a more practical variant on solving mazes.
+There are many pathfinding algorithms, the most popular are:
+1. Li algorithm
+2. Dijkstra's algorithm
+3. A* algorithm
