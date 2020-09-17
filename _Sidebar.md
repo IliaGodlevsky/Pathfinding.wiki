@@ -5,7 +5,7 @@
 
   * [Lee algorithm](https://github.com/IliaGodlevsky/PathFinding/wiki/Lee-algorithm)
   * [Dikstra algorithm](https://github.com/IliaGodlevsky/PathFinding/wiki/Dijkstra-algorithm)
-  * A* algorithm
+  * [A* algorithm](https://github.com/IliaGodlevsky/PathFinding/wiki/A-Star-Algorithm)
   * Greedy algorithms
   * Deep pathfinding algorithm
 
