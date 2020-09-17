@@ -1,4 +1,4 @@
-### [IVertec.cs](https://github.com/IliaGodlevsky/PathFinding/blob/master/PathFind/GraphLibrary/Vertex/Interface/IVertex.cs)
+### [IVertex.cs](https://github.com/IliaGodlevsky/PathFinding/blob/master/PathFind/GraphLibrary/Vertex/Interface/IVertex.cs)
 
 IVertex is an interface for all vertices in project. If you want algorithm to work correctly, you must realize that interface in class, that suppose to be a vertex class. 
 The IVertex interface includes
