@@ -1,6 +1,6 @@
 **Informal description**
 
-1. Place the node from which the pathfinding starts in the  empty queue.
+1. Place the vertex from which the pathfinding starts in the empty queue.
 2. Extract vertex from the head of the queue and mark it as visited.
 * If vertex is the target vertex, then complete the pathfinding with "success".
 * Otherwise, all neighbours of vertex that are not yet visited and are not in the queue must be added to the end of the queue.
