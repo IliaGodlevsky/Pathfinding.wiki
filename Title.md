@@ -1,1 +1,1 @@
-[Home page](Home Page)
+[[Home page]](Home Page)
