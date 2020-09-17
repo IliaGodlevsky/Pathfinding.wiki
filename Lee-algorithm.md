@@ -11,4 +11,4 @@ end the pathfinding with the result "failure".
 4. Return to item 2.
 
 ### Formal description : 
-[**LiAlgorithm.cs**](https://github.com/IliaGodlevsky/PathFinding/blob/master/PathFind/GraphLibrary/PathFindingAlgorithm/LiAlgorithm.cs)
+[**LeeAlgorithm.cs**](https://github.com/IliaGodlevsky/PathFinding/blob/master/PathFind/GraphLibrary/PathFindingAlgorithm/LeeAlgorithm.cs)
