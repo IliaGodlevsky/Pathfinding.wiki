@@ -13,4 +13,4 @@ When planning a route, it is actually not necessary to wait until the destinatio
 
 ***
 
-**Formal description** : [DijkstraAlgorithm.cs](https://github.com/IliaGodlevsky/PathFinding/blob/master/PathFind/GraphLibrary/PathFindingAlgorithm/DijkstraAlgorithm.cs)
+**Formal description** : [DijkstraAlgorithm.cs](https://github.com/IliaGodlevsky/PathFinding/blob/master/PathFind/Algorithm/PathFindingAlgorithms/DijkstraAlgorithm.cs)
