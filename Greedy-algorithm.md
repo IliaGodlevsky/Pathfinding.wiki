@@ -10,4 +10,4 @@ Using a greedy algorithm, expand the first neighbour of the vertex. After a neig
 
 **Formal description** : 
 
-[GreedyAlgorithm.cs](https://github.com/IliaGodlevsky/PathFinding/blob/master/PathFind/GraphLibrary/PathFindingAlgorithm/GreedyAlgorithm.cs)
+[GreedyAlgorithm.cs](https://github.com/IliaGodlevsky/PathFinding/blob/master/PathFind/Algorithm/PathFindingAlgorithms/DepthFirstAlgorithm.cs)
